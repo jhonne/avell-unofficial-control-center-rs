@@ -108,3 +108,7 @@ venv.bak/
 
 # SonarQube
 .scannerwork/
+
+# Local agent and planning files
+.claude/
+.planning/
